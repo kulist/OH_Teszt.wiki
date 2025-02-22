@@ -37,13 +37,33 @@ A feldolgozás utána a diákok adatai egyesével kiértékelésre kerülnek, ma
 **_load_student_data**
 * Elérhetőség: protected
 * Argumentumok: 
-> input: mixed(null|array)
+1. input: mixed(null|array)
 * Visszatérés: array
 
 Ez a függvény hivatott a külső fájlban elhelyezett _array_ formátumú adatok feldolgozásáért. A forrás tömb alapján adatmodellek segítségével _objektum_-okat épít a diákok adatairól.
 
 A mennyiben a függvény input argumentuma tömb formátumban kap adatot, ez esetben az kerül feldolgozásra, nem pedig a külső fájlban található adat.
 Ezt a funkciót a teszteléshez használt _EvaluationTest_ osztály használja.
+
+**_evaluate**
+* Elérhetőség: protected
+* Argumentumok: 
+1. student: Student model
+* Visszatérés: array['base', 'extra']
+
+Ez a függvény végzi el a diák eredményeinek kiértékelését és a pontok számítását.
+Elsőnek az alappontokat értékel ki a ___get_base_points_ metódus segítségével, amennyiben ezt teljesítette a diák a plusz pontokat is kiértékeli a ___get_extra_points_ metódus segítségével.
+
+**__get_base_points**
+* Elérhetőség: private
+* Argumentumok: 
+1. student: Student model
+2. base_point: ref float
+* Visszatérés: int
+
+Ez a függvény értékeli ki a kötelező 3 alaptantárgyból szerzett eredményeket. (20p alatt nem teljesített és a vizsga nem érvényes).
+Itt kerül kiértékelésre a felsőoktatási intézmény által megkövetelt tantárgy is a ___get_base_points_required_ metódus segítségével.
+Valamint legvégül is értékelődik ki a felsőoktatási intézmény által megkövetelt választható tantárgy is a ___get_base_points_required_optional_ metódus segítségével.
 
 # Modellek
 
