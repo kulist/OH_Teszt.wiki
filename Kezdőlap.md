@@ -13,6 +13,7 @@ A felvételi eljárás során ezen két tantárgy százalékos eredménye és a 
 Egy tantárgy nem teljesítettnem minősül, ha a vizsgaeredménye nem éri el a 20%-ot.
 
 Alappont (max: 400p):
+
 (Intézmény által kötelező tárgy százalékos eredménye + Intézmény által kötelezően választott tárgy eredménye) * 2
 
 Plusz pont jár :
