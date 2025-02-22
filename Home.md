@@ -1,4 +1,4 @@
-# Üdvözli az Egyszerűsített Poontszámító Kalkulátor!
+# Üdvözli az Egyszerűsített Pontszámító Kalkulátor!
 
 A program élesben kipróbálható a [Kiértékelő oldal](https://project.istvankulcsar.com/oh-test), linken.
 
