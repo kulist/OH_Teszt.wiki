@@ -1,6 +1,5 @@
 # Egyszerűsített pontszámító kalkulátor
 
-## Ismertető
 A program célja, hogy a BsC alapkézésre jelentkező diákok érettségi eredményeit kiértékelje a kiválasztott felsőoktatási intézmény követelményeinek tekintetében.
 
 Az érettségit tevő diákoknak kötelezően teljesíteni kell a következő tantárgyakat:
