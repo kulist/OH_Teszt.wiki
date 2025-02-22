@@ -95,6 +95,17 @@ Ebben a függvényben futjuk végig a diák extra teljesítménye (Emeltszintű 
 A maximális pontszám 100p-ban is itt kerül szabályozásra.
 
 # Modellek
+## Student
+### Paraméterek
 
+## UniversityFaculty
+### Paraméterek
+
+## Exam
+### Paraméterek
+
+## ExtraPoint
+### Paraméterek
 
 # Tesztek
+## EvaluationTest
