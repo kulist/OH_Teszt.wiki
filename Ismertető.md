@@ -12,12 +12,14 @@ A felvételi eljárás során ezen két tantárgy százalékos eredménye és a 
 Egy tantárgy nem teljesítettnem minősül, ha a vizsgaeredménye nem éri el a 20%-ot.
 
 Alappont (max: 400p):
+
 (Intézmény által kötelező tárgy százalékos eredménye + Intézmény által kötelezően választott tárgy eredménye) * 2
 
 Plusz pont jár :
 * Emeltszintű érettségi vizsgára darabonként (50p)
 * Középfokú (b2) nyelvvizsgára (28p)
 * Felsőfokú (c1) nyelvvizsgára (40p)
+
 _Amennyiben egy diák ugyanazon nyelvből több nyelvvizsgával is rendelkezik, azok közül a magasabb pontértéke kerül felszámolásra._
 
 **A plusz pontok maximális összege 100p**
