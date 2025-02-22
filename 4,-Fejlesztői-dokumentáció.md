@@ -83,6 +83,17 @@ Itt kerül kiértékelésre a felsőoktatási intézmény által kívánt kötel
 
 Ez a függvény ellenőrzi a felsőoktatási intézmény által megkövetelt szabadon választható tárgyának teljesítését. A függvény figyelembeveszi, hogy ha több vizsga is megfelelne az adott felsőoktatási intézménynek, akkor a magasabb pontszámú kerül kiválasztásra.
 
+****__get_base_extra_points**
+* Elérhetőség: private
+* Argumentumok: 
+1. student: Student model
+2. extra_point: ref float
+* Visszatérés: int
+
+Ebben a függvényben futjuk végig a diák extra teljesítménye (Emeltszintű vizsga, Nyelvvizsga) után járó pontokat. Az emeltszintért járó extra pontok már a vizsgák eredményének kiértékelésekor hozzá lesznek adva. Ebben a függvényben azt kell vizsgálni, hogy ha egy diák ugyanabból a nyelvből többszintű vizsgát tett, akkor a magasabb pontszám kerüljön kiértékelésre.
+
+A maximális pontszám 100p-ban is itt kerül szabályozásra.
+
 # Modellek
 
 
