@@ -83,7 +83,7 @@ Itt kerül kiértékelésre a felsőoktatási intézmény által kívánt kötel
 
 Ez a függvény ellenőrzi a felsőoktatási intézmény által megkövetelt szabadon választható tárgyának teljesítését. A függvény figyelembeveszi, hogy ha több vizsga is megfelelne az adott felsőoktatási intézménynek, akkor a magasabb pontszámú kerül kiválasztásra.
 
-****__get_base_extra_points**
+**__get_base_extra_points**
 * Elérhetőség: private
 * Argumentumok: 
 1. student: Student model
