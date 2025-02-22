@@ -65,6 +65,24 @@ Ez a függvény értékeli ki a kötelező 3 alaptantárgyból szerzett eredmén
 Itt kerül kiértékelésre a felsőoktatási intézmény által megkövetelt tantárgy is a ___get_base_points_required_ metódus segítségével.
 Valamint legvégül is értékelődik ki a felsőoktatási intézmény által megkövetelt választható tantárgy is a ___get_base_points_required_optional_ metódus segítségével.
 
+**__get_base_points_required**
+* Elérhetőség: private
+* Argumentumok: 
+1. student: Student model
+2. base_point: ref float
+* Visszatérés: int
+
+Itt kerül kiértékelésre a felsőoktatási intézmény által kívánt kötelező tantárgy(ak). A program végig iterálja a kötelező tárgyak listáját és kikeresi a diák által teljesített vizsgál listájából a megkövetelt szint figyelembevételével.
+
+**__get_base_points_required_optional**
+* Elérhetőség: private
+* Argumentumok: 
+1. student: Student model
+2. base_point: ref float
+* Visszatérés: int
+
+Ez a függvény ellenőrzi a felsőoktatási intézmény által megkövetelt szabadon választható tárgyának teljesítését. A függvény figyelembeveszi, hogy ha több vizsga is megfelelne az adott felsőoktatási intézménynek, akkor a magasabb pontszámú kerül kiválasztásra.
+
 # Modellek
 
 
