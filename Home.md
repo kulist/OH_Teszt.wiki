@@ -1,1 +1,1 @@
-Welcome to the OH_Teszt wiki!
+Üdvözli az Egyszerűsített Poontszámító Kalkulátor!
